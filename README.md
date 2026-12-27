@@ -43,7 +43,7 @@
 - 🌱 I'm currently learning about **CyberSecurity**
 - 💬 Ask me about : **(Don't!)**
 - 📫 How to reach me : [**personal.bvp616@gmail.com**](mailto:personal.bvp616@gmail.com)
-- 🗣️ I created a Portfolio : [**so u should check this :)**](https://pbvimukthi.github.io/portfolio/)
+- 🗣️ I created a Portfolio : [**so u should check this :)**](https://portfolio-bvp.web.app/)
 - ⚡ Fun fact : **I laugh at my own jokes. No one else does.**
 
 <br clear="right" />
